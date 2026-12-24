@@ -1,0 +1,26 @@
+# Python and editor output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+*.egg-info/
+build/
+dist/
+
+# Local endpoints and handouts with live IPv4 addresses
+/联调配置*.json
+/联调操作手册.md
+/A组上传接口.md
+/C组调阅接口.md
+
+# Runtime archives and evidence
+/pacs-data/
+/联调归档*/
+/联调日志/
+/联调样本*/
+*.dcm
+*.sqlite*
+*.log
+dicom.jsonl
+dicom.csv
